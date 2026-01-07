@@ -1,0 +1,62 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    background: black;
+    overflow: hidden;
+}
+
+/* Stars background */
+#starsCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+/* Main container */
+.container {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+/* Message */
+.message-box {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+}
+
+.message-box p {
+    color: #ff1a75;
+    font-size: 22px;
+    line-height: 1.8;
+    border: 3px solid #ff1a75;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px #ff1a75;
+    background: rgba(0,0,0,0.35);
+    width: 600px;
+    text-align: justify;
+}
+
+/* Heart canvas */
+#heartCanvas {
+    width: 600px;
+    height: 600px;
+    margin: auto;
+}

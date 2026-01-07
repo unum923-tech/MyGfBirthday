@@ -1,0 +1,70 @@
+/* الصفحة كلها */
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #000000;
+    font-family: 'Poppins', sans-serif;
+}
+canvas {
+    display: block;
+}
+
+/* نص التهنئة */
+.birthday-text, .page {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+.birthday-text h1, .page h1 {
+    font-size: 50px;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px #fff, 0 0 20px #ff69b4;
+}
+
+.birthday-text p, .page p {
+    font-size: 24px;
+    opacity: 0.9;
+    text-shadow: 0 0 10px #fff;
+}
+
+/* الأزرار */
+button {
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+button:hover {
+    background: white;
+    color: black;
+    transform: scale(1.05);
+}
+
+/* القمر */
+.moon {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #fff, #d9d9d9);
+    box-shadow: 0 0 60px rgba(255,255,255,0.6);
+    margin-bottom: 30px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 30px rgba(255,255,255,0.5); }
+    100% { box-shadow: 0 0 70px rgba(255,255,255,0.9); }
+}
